@@ -1,0 +1,7 @@
+/build/
+/tools/
+/*.zip
+/*.apk
+/*.jks
+/*.keystore
+/local.properties

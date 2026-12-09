@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="tw.ccsh.campusmap" android:versionCode="1" android:versionName="1.0.0">
+ <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="28" />
+ <application android:label="家齊高中地圖路徑導覽" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:allowBackup="false" android:icon="@drawable/ic_launcher">
+  <activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+ </application>
+</manifest>
